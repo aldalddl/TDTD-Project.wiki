@@ -1,0 +1,6 @@
+## Target customer
+
+## Marketing plan
+* 
+* 
+* 
