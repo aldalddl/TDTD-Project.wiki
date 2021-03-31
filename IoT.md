@@ -16,16 +16,14 @@ Mood light made of Arduino and connected to Android.
    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
 5. Writes code to IoTFragment.java in Android Studio.
    * Obtain and save the UUID of the Android device to be used.
-    
-     // SPP UUID service (you must edit this line)
-
-     private static final UUID MY_UUID = UUID.fromString("00001101-0000-1000-8000-00805F9B34FB");
+     
+     ![UUID](https://user-images.githubusercontent.com/47246760/113103964-e6a0fa00-923a-11eb-90f1-6c8429a2f08a.png)
+     
    * Save the MAC address of the Bluetooth module. 
     
-     // MAC-address of Bluetooth module (you must edit this line)
+     ![MACaddress](https://user-images.githubusercontent.com/47246760/113103975-eacd1780-923a-11eb-9696-f10eab4103cf.png)  
 
-     private static String address = "98:D3:36:71:60:35";
    * Code which data to pass to the Bluetooth module when the app presses which button.
 
 ## Demo
-   
+   https://user-images.githubusercontent.com/47246760/113103836-c1ac8700-923a-11eb-87a1-6dbeee3239b5.mp4
