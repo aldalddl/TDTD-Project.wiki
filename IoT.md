@@ -7,6 +7,11 @@ Mood light made of Arduino and connected to Android.
 * Galaxy 
 * Lamp case made of 3D printing.
 
+## Architecture
+* simple architecture
+
+![architecture_simple](https://user-images.githubusercontent.com/47246760/113110359-f07a2b80-9241-11eb-87f1-a755ab396c9a.png)
+
 ## Usage
 1. Connect the Arduino nano board to the laptop.
 2. Connect the LED sensor and Bluetooth module to the board.
