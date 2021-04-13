@@ -3,7 +3,11 @@
 ## Overview
 This app was created to prevent and treat anxiety disorders.
 
-[Presentation Video](https://youtu.be/prTo8yogprE)
+“The space where people with anxiety disorders identify their anxiety and get solutions.”
+
+
+
+[Presentation Video](https://youtu.be/prTo8yogprE) <- Click
 
 PPT Link
 
@@ -18,4 +22,5 @@ PPT Link
 
 ## Demo
 
-https://user-images.githubusercontent.com/47246760/114533147-8f624700-9c88-11eb-981e-29a31c3ec51d.mp4
+<iframe width="640" height="360" src="https://user-images.githubusercontent.com/47246760/114533147-8f624700-9c88-11eb-981e-29a31c3ec51d.mp4" frameborder="0" gesture="media" allowfullscreen=""></iframe>
+
