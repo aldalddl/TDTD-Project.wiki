@@ -1,6 +1,7 @@
 ## Usage
 
 
+![파베구조](https://user-images.githubusercontent.com/47246760/114528284-d7329f80-9c83-11eb-8eba-ab1f4b2a77c0.png)
 
 * Main Page - List of all posts
 
