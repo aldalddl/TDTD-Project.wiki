@@ -8,7 +8,7 @@ This app was created to prevent and treat anxiety disorders.
 PPT Link
 
 ## Requirements
-* 
+* Android Studio using androidx libraries (Android Studio 3.2 or later, build tool 28.0 or later)
 * 
 
 ## Installation
