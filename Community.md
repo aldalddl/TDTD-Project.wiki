@@ -1,14 +1,19 @@
-## 
+Community part is a space where app users share anxiety that they have experienced and their own solutions that have overcome the anxiety.
 
+You can see posts written by others in each category by cause of anxiety, and you can also write your own posts. 
 
-## Usage
+You can also view other people's chatbot reports and your own chatbot reports.
 
+## Data management 
+Data management works with Firebase linked to Android.
 All posts of Community are stored in the **Firebase(Realtime Database)** in the following structure:
 
 ![파베구조](https://user-images.githubusercontent.com/47246760/114528437-fc271280-9c83-11eb-99ad-8faebd0b6e99.png)
 
     [Uses's UID] -
     [Cause of anxiety / Written date / Number of "Like" / User's UID / Written contents]
+
+## Usage
 
 * Main Page - List of all posts
 
