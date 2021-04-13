@@ -20,6 +20,10 @@ PPT Link
 2. 
 3. 
 
+## Flow of the project
+
+![구현흐름](https://user-images.githubusercontent.com/47246760/114535492-16182380-9c8b-11eb-9587-e6db5c5a6b76.png)
+
 ## Demo
 
 <iframe width="640" height="360" src="https://user-images.githubusercontent.com/47246760/114533147-8f624700-9c88-11eb-981e-29a31c3ec51d.mp4" frameborder="0" gesture="media" allowfullscreen=""></iframe>
