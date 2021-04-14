@@ -12,18 +12,15 @@ constraints, one cannot visit a counselor every day.
 ```
 
 ## Feature
-*
-* 
-* 
 
-## Technology
-### Facial recognition 
-- OpenCV 
-- AndroidStudio
-### Camera on background
-- Quick Video Recorder
-### IoT 
-- Arduino
-- 3D Printing
-### Chat bot 
+### Chatbot
 - Web
+- DialogFlow
+### Collective intelligence
+- App(Android)
+- Community
+### Facial recognition 
+- App(Android)
+### IoT 
+- App(Android)
+- Mood lamp(Arduino/3D Printing)
