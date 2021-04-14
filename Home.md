@@ -26,5 +26,7 @@ PPT Link
 
 ## Demo
 
-<iframe width="640" height="360" src="https://user-images.githubusercontent.com/47246760/114533147-8f624700-9c88-11eb-981e-29a31c3ec51d.mp4" frameborder="0" gesture="media" allowfullscreen=""></iframe>
+[![Demo](https://user-images.githubusercontent.com/47246760/114663738-bd519500-9d35-11eb-95cd-63bf2f432d45.png)
+](https://user-images.githubusercontent.com/47246760/114663524-72d01880-9d35-11eb-9c89-e765c3a004d1.mp4 "Demo")
+
 
