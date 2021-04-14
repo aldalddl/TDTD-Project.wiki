@@ -9,7 +9,9 @@ This app was created to prevent and treat anxiety disorders.
 
 [Presentation Video](https://youtu.be/prTo8yogprE) 
 
-PPT Link
+[PPT-part(1)]([GP2_PPT(1).pptx.zip](https://github.com/aldalddl/TDTD-Project/files/6308911/GP2_PPT.1.pptx.zip))
+
+[PPT-part(2)]([GP2_PPT(2).pptx.zip](https://github.com/aldalddl/TDTD-Project/files/6308920/GP2_PPT.2.pptx.zip))
 
 ## Requirements
 * Android Studio using androidx libraries (Android Studio 3.2 or later, build tool 28.0 or later)
