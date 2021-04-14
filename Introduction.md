@@ -1,6 +1,10 @@
 ## Title
 Todack Todack (토닥토닥)
 
+"Todack Todack" refers to the act of taking care of someone with hands when comforting them, 
+so like this, we decided to name it to mean that the user wants to be comforted through our project.
+<br/>
+
 ## Motivation
 ```
 Drug therapy is used as a factor to reduce anxiety in people with current 
@@ -10,6 +14,7 @@ People with anxiety need elements that can give them continuous care and confide
 Psychological counseling is required to meet these factors, but due to time and space 
 constraints, one cannot visit a counselor every day.
 ```
+<br/>
 
 ## Technology 
 
