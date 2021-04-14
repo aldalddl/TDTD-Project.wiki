@@ -13,7 +13,10 @@ This app was created to prevent and treat anxiety disorders.
 
 ## Requirements
 * Android Studio using androidx libraries (Android Studio 3.2 or later, build tool 28.0 or later)
-* 
+* Arduino Uno & LED (for more part info, go to IoT page)
+* Firebase Realtime Database
+* Google Chatbot Dialogflow
+* Microsoft Azure
 
 ## Installation
 1. 
