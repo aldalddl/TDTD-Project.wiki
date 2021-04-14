@@ -1,8 +1,7 @@
 ## Title
-Todack Todack (토닥토닥)
+**Todack Todack (토닥토닥)**
 
-"Todack Todack" refers to the act of taking care of someone with hands when comforting them,
- 
+"Todack Todack" refers to the act of taking care of someone with hands when comforting them,<br/>
 so like this, we decided to name it to mean that the user wants to be comforted through our project.
 <br/>
 
