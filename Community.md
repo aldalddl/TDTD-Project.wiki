@@ -5,6 +5,7 @@
 * You can also view other people's chatbot reports and your own chatbot reports.
 
 * This is part of the collective intelligence function of our project.
+<br/>
 
 ## Data management 
 Data management works with Firebase linked to Android.
@@ -14,6 +15,7 @@ All posts of Community are stored in the **Firebase(Realtime Database)** in the 
 
     [Uses's UID] -
     [Cause of anxiety / Written date / Number of "Like" / User's UID / Written contents]
+<br/>
 
 ## Usage
 
