@@ -11,7 +11,7 @@ Psychological counseling is required to meet these factors, but due to time and 
 constraints, one cannot visit a counselor every day.
 ```
 
-## Feature
+## Technology 
 
 ### Chatbot
 - Web
