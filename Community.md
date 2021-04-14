@@ -22,11 +22,8 @@ All posts of Community are stored in the **Firebase(Realtime Database)** in the 
     (relevant to **community.java**)
 
     ![메인화면](https://user-images.githubusercontent.com/47246760/114526432-f16b7e00-9c81-11eb-8bcb-ee4f3176bc63.png)
-
-
-
-***
-
+#
+<br/>
 
 * Click **hamburger button in the upper left** -> 4 Post category (Family/Gender/Relationship/Ego)
 
@@ -35,10 +32,8 @@ All posts of Community are stored in the **Firebase(Realtime Database)** in the 
     ![메뉴](https://user-images.githubusercontent.com/47246760/114526435-f2041480-9c81-11eb-9263-12e5743d2578.png)
 
     If select one of them, can see posts belonging to that category.
-
-
-
-***
+#
+<br/>
 
 
 * Click **image button in the upper right** -> To see my reports or write posts
@@ -48,9 +43,8 @@ All posts of Community are stored in the **Firebase(Realtime Database)** in the 
     ![보고서버튼클릭](https://user-images.githubusercontent.com/47246760/114526634-24ae0d00-9c82-11eb-8c6f-a4fae062d45e.png)
 
     Here are the Todack chatbot reports you received.
-
-
-***
+#
+<br/>
 
 
 * Click one of the reports -> Can see detailed analysis of reports
@@ -58,9 +52,8 @@ All posts of Community are stored in the **Firebase(Realtime Database)** in the 
     (relevant to **report** folder)
 
     ![보고서기록클릭](https://user-images.githubusercontent.com/47246760/114526626-224bb300-9c82-11eb-8ba8-8d1b5b9797a0.png)
-
-
-***
+#
+<br/>
 
 
 * Click **'내 이야기 들려주기'button** -> To write my own solution about that psychological problem
@@ -68,9 +61,8 @@ All posts of Community are stored in the **Firebase(Realtime Database)** in the 
     (relevant to **writingSolution.java** in the **report** folder)
 
     ![보고서작성](https://user-images.githubusercontent.com/47246760/114526643-25df3a00-9c82-11eb-8864-2154d93089f9.png)
-
-
-***
+#
+<br/>
 
 
 * Back on the main page, click on one of the posts -> Can see detailed of the post / Can press "Like" / Can see the writer's report.
