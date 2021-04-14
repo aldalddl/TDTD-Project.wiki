@@ -18,11 +18,6 @@ This app was created to prevent and treat anxiety disorders.
 * Google Chatbot Dialogflow
 * Microsoft Azure
 
-## Installation
-1. 
-2. 
-3. 
-
 ## Flow 
 
 ![구현흐름](https://user-images.githubusercontent.com/47246760/114535492-16182380-9c8b-11eb-9587-e6db5c5a6b76.png)
