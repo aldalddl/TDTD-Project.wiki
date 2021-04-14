@@ -11,6 +11,8 @@ This app was created to prevent and treat anxiety disorders.
 
 [PPT Link](https://drive.google.com/file/d/1WoNtvRXelEBGSAWnk4dxV_udiJLr6W56/view?usp=sharing)
 
+<br/>
+
 ## Requirements
 * Android Studio using androidx libraries (Android Studio 3.2 or later, build tool 28.0 or later)
 * Arduino Uno & LED (for more part info, go to IoT page)
@@ -18,9 +20,13 @@ This app was created to prevent and treat anxiety disorders.
 * Google Chatbot Dialogflow
 * Microsoft Azure
 
+<br/>
+
 ## Flow 
 
 ![구현흐름](https://user-images.githubusercontent.com/47246760/114535492-16182380-9c8b-11eb-9587-e6db5c5a6b76.png)
+
+<br/>
 
 ## Demo
 
