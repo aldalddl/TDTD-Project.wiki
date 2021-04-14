@@ -7,7 +7,7 @@ This app was created to prevent and treat anxiety disorders.
 
 
 
-[Presentation Video](https://youtu.be/prTo8yogprE) <- Click
+[Presentation Video](https://youtu.be/prTo8yogprE) 
 
 PPT Link
 
@@ -20,7 +20,7 @@ PPT Link
 2. 
 3. 
 
-## Flow of the project
+## Flow 
 
 ![구현흐름](https://user-images.githubusercontent.com/47246760/114535492-16182380-9c8b-11eb-9587-e6db5c5a6b76.png)
 
