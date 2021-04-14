@@ -26,7 +26,7 @@ PPT Link
 
 ## Demo
 
-[![Demo](https://user-images.githubusercontent.com/47246760/114663738-bd519500-9d35-11eb-95cd-63bf2f432d45.png)
+[![Demo](https://user-images.githubusercontent.com/47246760/114664133-3e109100-9d36-11eb-82fb-34da68113968.png)
 ](https://user-images.githubusercontent.com/47246760/114663524-72d01880-9d35-11eb-9c89-e765c3a004d1.mp4 "Demo")
 
 
