@@ -9,7 +9,7 @@ This app was created to prevent and treat anxiety disorders.
 
 [Presentation Video](https://youtu.be/prTo8yogprE) 
 
-[PPT Link](https://drive.google.com/file/d/1WoNtvRXelEBGSAWnk4dxV_udiJLr6W56/view?usp=sharing)
+[PPT Link](https://drive.google.com/file/d/1MCKs2TGVoVQYt0bSLzX_L6v_NLW4nZZg/view?usp=sharing)
 
 <br/>
 
