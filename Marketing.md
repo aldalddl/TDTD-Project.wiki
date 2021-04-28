@@ -13,6 +13,8 @@
 * Positioning with the same feeling as a counselor and friend who always exists next to you.
 * It is differentiated in that it is a psychological counseling service conducted using AI chatbots, rather than a psychological counseling application that focuses on matching with actual counselors.
 
+***
+
 # SWOT
 ## Strengths
 * Provides psychological counseling services without requiring actual counselors.
@@ -31,6 +33,8 @@
 * As there are many related startups, other competitive applications can be produced.
 * Applications involving psychological counselors can be produced.
 
+***
+
 # 4P
 ## Product
 * Artificial Intelligence Psychological Counseling Service, TDTD.
@@ -48,8 +52,11 @@
 * Google play store
 * Web(ex. Chrome, Internet Explore)
 
+***
+
 # Expected profit
 * App Advertising
 * Generate profits by commercializing and selling IoT moods
 * Generate revenue by adding features for paid members
 * Generate profits by providing services to public institutions or private companies that require a lot of psychological counseling such as fire stations and health centers but lack psychological counselors.
+
