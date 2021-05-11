@@ -7,5 +7,5 @@ Introduction
  
 Procedure
 
-![](file:///Users/seokyungho/Downloads,"IMG_0396.JPG")
+![](file:///Users/seokyungho/Downloads/IMG_0396.jpg)
 
