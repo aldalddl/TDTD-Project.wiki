@@ -7,5 +7,6 @@ Emotion Recognition is used to analyze the user's facial expressions and to info
  
 * Procedure
 
-![](file:///Users/seokyungho/Downloads/IMG_0396.jpg)
+![IMG_0396](https://user-images.githubusercontent.com/50112244/117809164-cf711580-b298-11eb-94ee-26999cc84803.JPG)
+
 
