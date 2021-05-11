@@ -32,6 +32,17 @@ Emotion Recognition is used to analyze the user's facial expressions and to info
         detectTask.execute(inputStream);
     }
 ```
+2. App need access to the user's cell phone camera.
+
+```c
+  if (ContextCompat.checkSelfPermission(getApplicationContext(), Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED) {
+                    ActivityCompat.requestPermissions(FaceRecognitionAcitivity.this, new String[]{Manifest.permission.CAMERA, Manifest.permission.WRITE_EXTERNAL_STORAGE}, 0);
+                } else {
+
+                    if (checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE)
+                            == PackageManager.PERMISSION_GRANTED) { // contents }
+                    else { // contents }
+```
 
 
 * Procedure
