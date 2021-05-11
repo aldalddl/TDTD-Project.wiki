@@ -42,4 +42,5 @@ Emotion Recognition is used to analyze the user's facial expressions and to info
 
 If the anxiety index is higher than the standard, a message indicates that consultation is needed.
 
+![IMG_0397 2](https://user-images.githubusercontent.com/50112244/117809895-b2891200-b299-11eb-8bdd-e322d1d854b1.JPG)
 
