@@ -5,6 +5,35 @@ Emotion Recognition is used to analyze the user's facial expressions and to info
 
 2. App will use an `AsyncTask` and the Microsoft Face API to detect the faces in an image and get information about facial attributes such as age, gender, emotions
  
+* Requirements
+Azure API Key must be entered as required.
+
+```c
+  @Override
+            protected void onPostExecute(Face[] faces) {
+                pd.dismiss();
+                Intent intent = new Intent(getApplicationContext(), ResultActivity.class);
+                Gson gson = new Gson();
+                String data = gson.toJson(faces);
+                if (faces == null || faces.length == 0) {
+                    makeToast("No faces detected. You may not have added the API Key or try retaking the picture.");
+                } else {
+                    intent.putExtra("list_faces", data);
+                    ByteArrayOutputStream stream = new ByteArrayOutputStream();
+                    mBitmap.compress(Bitmap.CompressFormat.PNG, 100, stream);
+                    byte[] byteArray = stream.toByteArray();
+
+                    intent.putExtra("image", byteArray);
+                    startActivity(intent);
+                }
+
+            }
+        };
+        detectTask.execute(inputStream);
+    }
+```
+
+
 * Procedure
 
 ![IMG_0396](https://user-images.githubusercontent.com/50112244/117809164-cf711580-b298-11eb-94ee-26999cc84803.JPG)
