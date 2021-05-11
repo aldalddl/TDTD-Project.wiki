@@ -6,7 +6,7 @@ Emotion Recognition is used to analyze the user's facial expressions and to info
 2. App will use an `AsyncTask` and the Microsoft Face API to detect the faces in an image and get information about facial attributes such as age, gender, emotions
  
 * Requirements
-Azure API Key must be entered as required.
+1. Azure API Key must be entered as required.
 
 ```c
   @Override
@@ -37,5 +37,9 @@ Azure API Key must be entered as required.
 * Procedure
 
 ![IMG_0396](https://user-images.githubusercontent.com/50112244/117809164-cf711580-b298-11eb-94ee-26999cc84803.JPG)
+
+*Result
+
+If the anxiety index is higher than the standard, a message indicates that consultation is needed.
 
 
