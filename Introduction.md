@@ -17,8 +17,6 @@ constraints, one cannot visit a counselor every day.
 ```
 <br/>
 
-## Technology 
-
 ### Chatbot
 - Web
 - DialogFlow
