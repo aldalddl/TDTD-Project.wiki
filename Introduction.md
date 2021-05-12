@@ -20,11 +20,17 @@ constraints, one cannot visit a counselor every day.
 ### Chatbot
 - Web
 - DialogFlow
+<br/>
+
 ### Collective intelligence
 - App(Android)
 - Community
+<br/>
+
 ### Facial recognition 
 - App(Android)
+<br/>
+
 ### IoT 
 - App(Android)
 - Mood lamp(Arduino/3D Printing)
