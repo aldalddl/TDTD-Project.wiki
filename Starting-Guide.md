@@ -18,9 +18,3 @@
 ```
 </br>
 </br>
-
-
-* Web
-```
-1. Go to the website.
-```
