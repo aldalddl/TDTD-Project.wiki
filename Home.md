@@ -1,4 +1,4 @@
-# Todack Todack (토닥토닥)
+# Todak Todak (토닥토닥)
 
 ## Overview
 This app was created to prevent and treat anxiety disorders.
