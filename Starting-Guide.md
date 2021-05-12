@@ -16,6 +16,8 @@
 4. Run smartphone application.
 ```
 
+</br>
+
 * Web
 ```
 1. Go to the website.
