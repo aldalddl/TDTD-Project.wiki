@@ -8,7 +8,7 @@ Emotion Recognition is used to analyze the user's facial expressions and to info
 <br/>
 
 ## Requirements
-1. Azure API Key must be entered as required.
+**1. Azure API Key must be entered as required.**
 
 ```c
   @Override
@@ -34,7 +34,7 @@ Emotion Recognition is used to analyze the user's facial expressions and to info
         detectTask.execute(inputStream);
     }
 ```
-2. App need access to the user's cell phone camera.
+**2. App need access to the user's cell phone camera.**
 
 ```c
   if (ContextCompat.checkSelfPermission(getApplicationContext(), Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED) {
