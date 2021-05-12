@@ -5,7 +5,7 @@
 3. [Marketing](https://github.com/aldalddl/TDTD-Project/wiki/Marketing)
 
 ## Guide & API
-1. [Starting guide](https://github.com/aldalddl/TDTD-Project/wiki/API-Documentation)
+1. [Starting guide](https://github.com/aldalddl/TDTD-Project/wiki/Starting-Guide)
 2. [API Documentation](https://github.com/aldalddl/TDTD-Project/wiki/API-Documentation)
 
 ## Web
