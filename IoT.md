@@ -10,7 +10,7 @@ Mood light made of Arduino and connected to Android.
 <br/>
 
 ## Architecture
-* Simple architecture
+* Simple Architecture
 
 ![architecture_simple](https://user-images.githubusercontent.com/47246760/113110359-f07a2b80-9241-11eb-87f1-a755ab396c9a.png)
 <br/>
