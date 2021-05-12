@@ -1,6 +1,7 @@
 
 
 ## Starting Guide
+</br>
 
 * App
 ```
@@ -15,8 +16,9 @@
 ```
 4. Run smartphone application.
 ```
-
 </br>
+</br>
+
 
 * Web
 ```
