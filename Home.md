@@ -31,5 +31,5 @@ This app was created to prevent and treat anxiety disorders.
 
 ## Demo
 
-[![Demo]()(https://user-images.githubusercontent.com/65820741/121632925-d750ef00-cabc-11eb-8e02-eb0c84ad46b5.mp4)]
+[![Demo](https://user-images.githubusercontent.com/65820741/121632925-d750ef00-cabc-11eb-8e02-eb0c84ad46b5.mp4)]
 
