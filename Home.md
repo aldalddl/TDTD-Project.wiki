@@ -8,8 +8,8 @@ This app was created to prevent and treat anxiety disorders.
 
 
 
-[Presentation Video]<br><br>
-[![썸네일](https://user-images.githubusercontent.com/65820741/121635164-bdb1a680-cac0-11eb-9dc4-c6b25e1b49eb.png)](https://youtu.be/HYUralk3Su0)
+[Presentation Video](https://user-images.githubusercontent.com/65820741/121635164-bdb1a680-cac0-11eb-9dc4-c6b25e1b49eb.png)](https://youtu.be/HYUralk3Su0)<br><br>
+[![썸네일](https://user-images.githubusercontent.com/65820741/121635164-bdb1a680-cac0-11eb-9dc4-c6b25e1b49eb.png)](https://youtu.be/HYUralk3Su0)
 
 [PPT Link](https://drive.google.com/file/d/1FLkvjs0_5uiTeM3xE1It8cQC-pC3znFZ/view?usp=sharing)
 
@@ -32,5 +32,5 @@ This app was created to prevent and treat anxiety disorders.
 
 ## Demo
 
-[![졸작3DemoFirst](https://user-images.githubusercontent.com/65820741/121634536-b4740a00-cabf-11eb-92ec-4b56788750ab.png)](https://youtu.be/c2wXuhkcU_s)
+[![졸작3DemoFirst](https://user-images.githubusercontent.com/65820741/121634536-b4740a00-cabf-11eb-92ec-4b56788750ab.png)](https://youtu.be/c2wXuhkcU_s)
 
