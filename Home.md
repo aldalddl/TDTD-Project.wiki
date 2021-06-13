@@ -8,10 +8,10 @@ This app was created to prevent and treat anxiety disorders.
 
 
 
-[-> Presentation Video](https://youtu.be/HYUralk3Su0)<br><br>
-[![썸네일](https://user-images.githubusercontent.com/65820741/121635164-bdb1a680-cac0-11eb-9dc4-c6b25e1b49eb.png)](https://youtu.be/HYUralk3Su0)
+[-> Presentation Video](https://youtu.be/rfTYBVgU0Yk)<br><br>
+[![썸네일](https://user-images.githubusercontent.com/65820741/121635164-bdb1a680-cac0-11eb-9dc4-c6b25e1b49eb.png)](https://youtu.be/rfTYBVgU0Yk)
 
-[-> PPT Link](https://drive.google.com/file/d/1FLkvjs0_5uiTeM3xE1It8cQC-pC3znFZ/view?usp=sharing)
+[-> PPT Link](https://drive.google.com/file/d/1aLcuounDenUFkzS8NjGtWxrZPJzFpVtC/view?usp=sharing)
 
 <br/>
 
